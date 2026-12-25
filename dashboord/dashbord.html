@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentBridge / Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="dashbordstyle.css">
+</head>
+<body>
+
+    <header class="logo">
+        <div class="logo-container">
+            <i class="fa-solid fa-briefcase logo-icon"></i>
+            <span class="logo-text">TalentBridge</span>
+        </div>
+        <div class="header">
+            <form class="search">
+                <div class="icon-search">
+                    <label for="search" class="search-label"></label>
+                    <input type="text" id="search" class="search-input" placeholder="Rechercher des offres, candidats...">
+                </div>
+                <button type="submit" class="search-btn">Rechercher</button>
+            </form>
+        </div>
+        <div class="user">
+            <div class="user-name">Bonjour, <span>Abd RAHIM</span></div>
+            <div class="profile-photo">AR</div>
+        </div>
+    </header>
+
+
+    <aside class="sidebar">
+        <ul class="sidebar-ul">
+            <li>
+                <a href="./../page1/landingpage.html"><i class="fa-solid fa-chart-pie"></i> <span class="mediaQ">Vue générale</span></a>
+            </li>
+            <li class="active">
+                <a href="#"><i class="fa-solid fa-gauge"></i> <span class="mediaQ">Dashboard</span></a>
+            </li>
+            <li>
+                <a href="./../boord-manager/boordmanag.html"><i class="fa-solid fa-briefcase"></i> <span class="mediaQ">Offres d'Emploi</span></a>
+            </li>
+            <li>
+                <a href="#"><i class="fa-solid fa-building"></i> <span class="mediaQ">Entreprises</span></a>
+            </li>
+            <li>
+                <a href="#"><i class="fa-solid fa-users"></i> <span class="mediaQ">Candidats</span></a>
+            </li>
+            <li>
+                <a href="#"><i class="fa-solid fa-file-invoice"></i> <span class="mediaQ">Rapports</span></a>
+            </li>
+            <li>
+                <a href="#"><i class="fa-solid fa-gear"></i> <span class="mediaQ">Paramètres</span></a>
+            </li>
+
+        </ul>
+    
+
+
+    </aside>
+    <div class="maine">
+        <main class="content">
+            <section class="offres">
+                <div class="card">
+                    <span class="stat-title">Offres Actives</span>
+                    <span class="stat-value">1,842</span>
+                </div>
+                <div class="card">
+                    <span class="stat-title">Candidatures</span>
+                    <span class="stat-value">9,310</span>
+                </div>
+                <div class="card">
+                    <span class="stat-title">Nouveaux Candidats</span>
+                    <span class="stat-value">480</span>
+                </div>
+                <div class="card">
+                    <span class="stat-title">Taux de Réponse</span>
+                    <span class="stat-value">78%</span>
+                </div>
+            </section>
+            <section class="section">
+                <h2 class="section-title">Tableau des données récentes (Tech & IT)</h2>
+                <div class="tablo">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Offre</th>
+                                <th>Entreprise</th>
+                                <th>Type</th>
+                                <th>Localisation</th>
+                                <th>Candidatures</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="font-weight: 500;">Ingénieur Logiciel Full-Stack</td>
+                                <td>Novatech Solutions</td>
+                                <td><span class="cdi">CDI</span></td>
+                                <td>Paris</td>
+                                <td>124</td>
+                                <td><button class="btn">Voir</button></td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 500;">Data Scientist / AI Engineer</td>
+                                <td>Quantify Labs</td>
+                                <td><span class="freelance">Freelance</span></td>
+                                <td>Télétravail</td>
+                                <td>58</td>
+                                <td><button class="btn">Voir</button></td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 500;">Développeur Mobile Flutter</td>
+                                <td>Atlas Apps</td>
+                                <td><span class="cdi">CDI</span></td>
+                                <td>Rabat</td>
+                                <td>34</td>
+                                <td><button class="btn">Voir</button></td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 500;">DevOps Engineer</td>
+                                <td>CloudScale Systems</td>
+                                <td><span class="cdi">CDI</span></td>
+                                <td>Marrakech</td>
+                                <td>65</td>
+                                <td><button class="btn">Voir</button></td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 500;">Consultant Cybersécurité</td>
+                                <td>SecureNet S.A.</td>
+                                <td><span class="freelance">Freelance</span></td>
+                                <td>Télétravail</td>
+                                <td>27</td>
+                                <td><button class="btn">Voir</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="section">
+                <h2 class="section-title" style="margin-bottom: 12px;">Actions rapides</h2>
+                <div class="action-buttons">
+                    <button class="btn-primary hvr-shadow-3d">Publier une Offre</button>
+                    <button class="btn-secondary hvr-float">Importer CVs</button>
+                    <button class="btn-secondary hvr-float">Exporter Rapport</button>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="Contact">
+                <div>
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope" style="color: #888888; margin-right: 8px;"></i> contact@talentbridge.ma</p>
+                    <p><i class="fas fa-phone" style="color: #888888; margin-right: 8px;"></i> +212 522 00 00 00</p>
+                </div>
+                <div>
+                    <h4>Réseaux Sociaux</h4>
+                    <div class="social-media">
+                        <a href="#" class="hvr-float"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hvr-float"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="hvr-float"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+
+                    <h4>Newsletter</h4>
+                    <form class="newsletter">
+                        <div class="gmail">
+                            <label for="email" class="gmail"></label>
+                            <input type="email" id="email" class="gmail" placeholder="Adresse Email" required>
+                        </div>
+                        <button type="submit" class="btn-primary hvr-shadow-3d" id="btn-sabonner">S'abonner</button>
+                    </form>
+                </div>
+            </div>
+        </footer>
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

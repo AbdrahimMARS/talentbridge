@@ -1,0 +1,163 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+
+.element {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100%; 
+  background-color:  #e2e8f0;
+  box-sizing: border-box;
+  padding: 20px;
+}
+
+
+.cadr {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 45px 35px;
+  width: 100%;
+  max-width: 440px; 
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+  box-sizing: border-box;
+}
+
+.form-h {
+  text-align: center;
+  margin-bottom: 25px;
+}
+.form-h i{
+     color: #0b61cc;
+     font-size: 36px;
+     margin-top: 0px;
+}
+.bland-title{
+    color: #0b61cc;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.form-title {
+  font-size: 20px;
+  color: #1a202c;
+  font-weight: 700;
+  margin: 0;
+}
+
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.input-frome{
+     position: relative;
+    width: 100%;
+}
+.input-frome .input-icon{
+    position: absolute;
+    left: 15px;
+    top: 32%;
+    color: #cbd5e1;
+}
+
+.form input {
+  width: 100%;
+  padding: 14px 40px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px; 
+  font-size: 14px;
+  color: #1a202c;
+  outline: none;
+  background: #ffffff;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+
+.form input:focus {
+  border-color: #1d4ed8;
+}
+
+.form input::placeholder {
+  color: #8e959e;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 14px;
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 12px;
+  color: #1a202c;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+
+.btn-submit:hover {
+  background: #1a202c;
+  border-color: #607cb5;
+  color: #ffffff;
+}
+
+
+.footer-form {
+  text-align: center;
+  margin-top: 5px;
+  font-size: 14px;
+  color: #718096;
+  font-weight: 500;
+}
+
+.footer-form a {
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-form a:hover {
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 480px) {
+    
+    .element {
+        padding: 10px; 
+    }
+
+    .cadr {
+        padding: 30px 20px; 
+        border-radius: 16px;
+    }
+
+    .bland-title {
+        font-size: 30px; 
+    }
+
+    .form-title {
+        font-size: 18px; 
+    }
+
+
+    .form input {
+        padding: 15px 15px 15px 45px; 
+        font-size: 16px; 
+    }
+
+    .btn-submit {
+        padding: 15px;
+        font-size: 16px;
+    }
+}

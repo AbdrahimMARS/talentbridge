@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>regester</title>
+    <title>TalentBridge - Landing Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./../page4/regist.css">
+</head>
+<body>
+    <div class="register-principal">
+        <div class="register">
+            <i class="fas fa-briefcase"></i> 
+            <h2 >TalentBridge</h2>
+            <h3 >Creer un Compte</h3>
+        </div>
+
+        <form action="#" class="register-form">
+            
+            <div class="form-inicial">
+                <div class="form-donner">
+                    <label>Nom complet</label>
+                    <i class="far fa-user input-icon"></i>
+                    <input type="text" placeholder="IMAD EL HANDI" required />
+                </div>
+                <div class="form-donner">
+                    <label>Email</label>
+                    <i class="far fa-envelope input-icon"></i>
+                    <input type="email" placeholder="imad@example.com" required />
+                </div>
+            </div>
+
+            <div class="form-inicial">
+                <div class="form-donner">
+                    <label>Telephone</label>
+                    <i class="fas fa-phone-alt input-icon"></i>
+                    <input type="tel" placeholder="+212 000 000000" required />
+                </div>
+                <div class="form-donner">
+                    <label>Poste recherche</label>
+                    <input type="text" placeholder="Ex: Developpeur Web" required />
+                </div>
+            </div>
+
+            <div class="form-donner">
+                <label>Niveau d'experience</label>
+                <i class="fas fa-briefcase input-icon"></i>
+                <select style="appearance: none;" required>
+                    <option value="" disabled selected>Selectionnez...</option>
+                    <option value="debutant">Debutant (0-2 ans)</option>
+                    <option value="intermediaire">Intermediaire (2-5 ans)</option>
+                    <option value="avance">Avance (5+ ans)</option>
+                </select>
+            </div>
+
+            <div class="form-inicial">
+                <div class="form-donner">
+                    <label>Mot de passe</label>
+                    <i class="fas fa-lock input-icon"></i>
+                    <input type="password" placeholder="••••••••" required>
+                    <i class="far fa-eye toggle-password"></i>
+                </div>
+                <div class="form-donner">
+                    <label>Confirmation</label>
+                    <i class="fas fa-lock input-icon"></i>
+                    <input type="password" placeholder="••••••••" required>
+                    <i class="far fa-eye toggle-password"></i>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-submit">S'inscrire</button>
+            
+            <div class="form-footer">
+                deja inscrit ? <a href="./../page2/login.html">Se connecter</a>
+            </div>
+            
+        </form>
+    </div>
+    
+</body>
+</html>
